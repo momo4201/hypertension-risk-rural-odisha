@@ -1,0 +1,19 @@
+# Patient data: never commit
+data/*
+!data/README.md
+*.xlsx
+*.xls
+*.csv
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Generated files
+notebooks/feature_importance_publication.*
+
+# OS
+.DS_Store
+Thumbs.db
